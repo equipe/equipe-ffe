@@ -2,9 +2,7 @@
 
 # Tell Honeybadger which revision just went live.
 #
-# Kamal has no deploy tracking of its own. On Heroku the platform reports
-# deploys for us, which is why the Heroku apps show up under Deploys in
-# Honeybadger and the Kamal ones did not.
+# Kamal has no deploy tracking of its own.
 #
 # Hooks run on the machine that runs `kamal deploy`, not on the server. That is
 # what makes this simple: `honeybadger deploy` finds config/environment.rb in
