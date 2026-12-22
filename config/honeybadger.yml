@@ -36,3 +36,7 @@ debug: false
 # Enable Honeybadger Insights
 insights:
   enabled: false
+
+# On, the gem masks every SQL statement with regexps inside the request, and records each cache read and log line.
+breadcrumbs:
+  enabled: false
